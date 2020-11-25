@@ -1,3 +1,6 @@
+# Panopticon 공유 노션
+[Panopticon](https://www.notion.so/7417bc8fe4614754b49bdd17745d25a2)
+
 ### [그라운드 룰](https://www.notion.so/39587e5627684263b73cf6777bb269d5)
 - [Git 활용 규칙](https://www.notion.so/Git-16ea7739aa13494f9ba7612ffc64bdb2)
 - [네이밍 컨벤션](https://www.notion.so/712ba53d36e2481191ab94a4c0e06b37)
