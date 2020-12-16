@@ -1,5 +1,7 @@
 # Panopticon([Notion Link](https://www.notion.so/7417bc8fe4614754b49bdd17745d25a2))
 
+![Notion 캡처](https://i.imgur.com/OnPSev8.png)
+
 ### 1. 그라운드 룰 ([Notion Link](https://www.notion.so/39587e5627684263b73cf6777bb269d5))
 
 - **Simple is best**
