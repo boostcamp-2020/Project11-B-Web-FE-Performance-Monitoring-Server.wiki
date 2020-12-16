@@ -1,6 +1,6 @@
 # Panopticon([Notion Link](https://www.notion.so/7417bc8fe4614754b49bdd17745d25a2))
 
-### 1. 그라운드 룰
+### 1. 그라운드 룰 [Notion Link](https://www.notion.so/39587e5627684263b73cf6777bb269d5)
 
 - **Simple is best**
 - 컨벤션
@@ -16,7 +16,7 @@
 - 저희의 팀 그라운드 룰에 대해서 더 궁금하신 점이 있다면, [링크](https://www.notion.so/39587e5627684263b73cf6777bb269d5)를 클릭하시면 더 자세히 볼 수 있습니다.
 
 
-### 2. 기능 정리
+### 2. 기능 정리 [Notion Link](https://www.notion.so/fe29f30d340641e1b615d840e83841d2)
 
 - 기능 정리는 [링크](https://www.notion.so/fe29f30d340641e1b615d840e83841d2)를 클릭하시면 SDK, ADMIN, SERVER에 대해서 자세히 볼 수 있습니다.
 
