@@ -1,4 +1,4 @@
-# [Panopticon](https://www.notion.so/7417bc8fe4614754b49bdd17745d25a2)
+# Panopticon([Notion Link](https://www.notion.so/7417bc8fe4614754b49bdd17745d25a2))
 
 ### 1. 그라운드 룰
 
